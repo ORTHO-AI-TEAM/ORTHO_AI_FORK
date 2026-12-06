@@ -1,0 +1,16 @@
+Orthopedic X-ray Classification - MobileNetV2
+Test Accuracy: 94.34%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Abnormal       1.00      0.93      0.96        41
+      Normal       0.80      1.00      0.89        12
+
+    accuracy                           0.94        53
+   macro avg       0.90      0.96      0.93        53
+weighted avg       0.95      0.94      0.95        53
+
+Confusion Matrix:
+[[38  3]
+ [ 0 12]]
