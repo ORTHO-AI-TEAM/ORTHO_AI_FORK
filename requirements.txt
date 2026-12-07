@@ -1,0 +1,10 @@
+tensorflow
+streamlit
+numpy
+pandas
+scikit-learn
+matplotlib
+opencv-python
+pillow
+shap
+mysql-connector-python
